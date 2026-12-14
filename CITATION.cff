@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite both the article and this repository."
+title: "Uncertainty-Preserving Resolver Response Model: Code, Data and Experiment Results"
+type: software
+version: "1.0.0"
+date-released: "2026-12-14"
+repository-code: "https://github.com/LSware-RnD/MICP"
+url: "https://github.com/LSware-RnD/MICP"
+license: MIT
+authors:
+  - name: "LSware R&D"
+keywords:
+  - music identifiers
+  - resolver
+  - ISRC
+  - ISWC
+  - uncertainty preservation
+  - MusicBrainz
+preferred-citation:
+  type: article
+  title: "이종 음악 식별체계 연계를 위한 불확실성 보존형 Resolver 응답 모델 설계"
+  authors:
+    - name: "LSware R&D"
+  journal: "한국소프트웨어감정평가학회 논문지"
+  status: submitted

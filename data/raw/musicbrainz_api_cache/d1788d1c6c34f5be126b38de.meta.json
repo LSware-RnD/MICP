@@ -1,0 +1,6 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22IU%22+AND+type%3Aperson+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T04:06:48.236394+00:00",
+  "http_status": 200,
+  "sha256": "c268c1ade06c445c376202b43a1d61e7b1362c09029d49451b08d4ffe296894e"
+}

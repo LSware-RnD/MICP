@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22SHINee%22+AND+type%3Agroup+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:30:25.024850+00:00",
+  "http_status": 200,
+  "sha256": "9e5068db0e2c84746768d547feb45d249a83ba229014bdc94a6d08957b2cbc5b",
+  "cache_key": "ea55c461dbc7cf9d2a535f64",
+  "post_body": null
+}

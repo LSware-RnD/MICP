@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22NewJeans%22+AND+type%3Agroup+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:30:11.633314+00:00",
+  "http_status": 200,
+  "sha256": "3a16b5df9611134bf346dbcc091d8fcadd80ec89306ff7e9ae14c29f9371fa6d",
+  "cache_key": "a0620b80e8e7b4938ef76928",
+  "post_body": null
+}

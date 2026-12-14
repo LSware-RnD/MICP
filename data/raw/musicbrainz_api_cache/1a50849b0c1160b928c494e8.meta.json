@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22EXO%22+AND+type%3Agroup+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:29:38.491439+00:00",
+  "http_status": 200,
+  "sha256": "ad0119d8f95251e95b232087524bd99deacd128264b69a13b079eece9bea2174",
+  "cache_key": "1a50849b0c1160b928c494e8",
+  "post_body": null
+}

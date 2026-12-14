@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22Stray+Kids%22+AND+type%3Agroup+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:30:00.392387+00:00",
+  "http_status": 200,
+  "sha256": "be8679a85bddf27a19e698c563dec0aee7ff6724f334e36a01b12f73cd3620c9",
+  "cache_key": "3ee552bf4b962502764c832b",
+  "post_body": null
+}

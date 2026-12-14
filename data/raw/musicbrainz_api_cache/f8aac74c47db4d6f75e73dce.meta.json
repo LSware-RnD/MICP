@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22aespa%22+AND+type%3Agroup+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:30:16.205648+00:00",
+  "http_status": 200,
+  "sha256": "af1f2ef6e53506e065745128dfdb6340dd4b375742d0db75d2708af767da051e",
+  "cache_key": "f8aac74c47db4d6f75e73dce",
+  "post_body": null
+}

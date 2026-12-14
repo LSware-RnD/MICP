@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22Red+Velvet%22+AND+type%3Agroup+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:29:29.957955+00:00",
+  "http_status": 200,
+  "sha256": "6e3de638fcb03734dfd66ccc9d977da8ad9ec9ceebcc48afafcf02d7c6266279",
+  "cache_key": "e7be5bf4f68c89a677a62d86",
+  "post_body": null
+}

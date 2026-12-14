@@ -1,0 +1,7 @@
+﻿condition,recordings,divergent_notice,relation_conflict
+same_full_lists,79,0,0
+overlapping_subset,79,0,0
+disjoint_partial_lists,79,79,0
+one_side_unmentioned,79,0,0
+valid_complete_full_plus_subset,79,0,0
+false_complete_partial_plus_other,79,79,79

@@ -1,0 +1,16 @@
+﻿artist,country,unique_recordings,linked_recordings,unlinked_recordings,catalogue_complete,unlinked_percent,wilson95_low_percent,wilson95_high_percent
+BTS,KR,539,136,403,True,74.77,70.93,78.25
+BLACKPINK,KR,284,198,86,True,30.28,25.23,35.86
+IU,KR,251,116,135,True,53.78,47.61,59.85
+TWICE,KR,758,352,406,True,53.56,50.0,57.09
+Red Velvet,KR,249,82,167,True,67.07,61.01,72.61
+EXO,KR,405,217,188,True,46.42,41.62,51.29
+SEVENTEEN,KR,338,12,326,True,96.45,93.9,97.96
+Stray Kids,KR,367,201,166,True,45.23,40.22,50.35
+NewJeans,KR,113,51,62,True,54.87,45.68,63.73
+aespa,KR,242,77,165,True,68.18,62.07,73.73
+SHINee,KR,908,751,157,True,17.29,14.97,19.89
+The Beatles,GB,3000,1701,1299,False,43.3,41.54,45.08
+Taylor Swift,US,2901,2322,579,True,19.96,18.54,21.45
+ABBA,SE,1545,949,596,True,38.58,36.18,41.03
+Queen,GB,3000,2359,641,False,21.37,19.94,22.87

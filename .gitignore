@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/rebuilt/
+data/new_snapshot/
+data/raw/new_cache/
+results/rerun/
+results_rerun/
+.venv/
+.idea/
+.vscode/

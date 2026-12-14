@@ -1,0 +1,80 @@
+{
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+    "cpu_count": 8,
+    "stdlib_only": true
+  },
+  "note": "Resolver-internal judgment only; network latency and real institution I/O are not measured.",
+  "results": [
+    {
+      "sources": 2,
+      "queries": 9523,
+      "positive_claims_per_query": 1.55,
+      "judgment_us_per_query": {
+        "union": 1.1,
+        "full": 6.08
+      },
+      "response_bytes_per_query": {
+        "union": 97.0,
+        "full": 330.1
+      },
+      "peak_memory_bytes_per_query": {
+        "union": 263.7,
+        "full": 881.7
+      }
+    },
+    {
+      "sources": 3,
+      "queries": 9523,
+      "positive_claims_per_query": 2.26,
+      "judgment_us_per_query": {
+        "union": 1.22,
+        "full": 6.87
+      },
+      "response_bytes_per_query": {
+        "union": 98.4,
+        "full": 388.9
+      },
+      "peak_memory_bytes_per_query": {
+        "union": 264.0,
+        "full": 885.8
+      }
+    },
+    {
+      "sources": 5,
+      "queries": 9523,
+      "positive_claims_per_query": 3.7,
+      "judgment_us_per_query": {
+        "union": 1.53,
+        "full": 8.75
+      },
+      "response_bytes_per_query": {
+        "union": 98.9,
+        "full": 507.3
+      },
+      "peak_memory_bytes_per_query": {
+        "union": 264.1,
+        "full": 887.5
+      }
+    },
+    {
+      "sources": 10,
+      "queries": 9523,
+      "positive_claims_per_query": 7.29,
+      "judgment_us_per_query": {
+        "union": 2.08,
+        "full": 14.55
+      },
+      "response_bytes_per_query": {
+        "union": 99.0,
+        "full": 803.7
+      },
+      "peak_memory_bytes_per_query": {
+        "union": 263.6,
+        "full": 888.1
+      }
+    }
+  ]
+}

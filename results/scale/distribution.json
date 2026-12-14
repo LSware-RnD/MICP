@@ -1,0 +1,179 @@
+{
+  "recordings": 14898,
+  "linked_queries": 9523,
+  "unlinked": 5375,
+  "unique_works_in_graph": 1898,
+  "unique_linked_works": 1898,
+  "edges": 9726,
+  "works_per_linked_recording": {
+    "1": 9391,
+    "2": 96,
+    "3": 19,
+    "4+": 17
+  },
+  "medley_attribute_recordings": 83,
+  "multi_artist_recordings": 2,
+  "relation_attributes": {
+    "(none)": 5854,
+    "live": 3244,
+    "cover": 431,
+    "partial": 218,
+    "medley": 199,
+    "karaoke": 174,
+    "instrumental": 111,
+    "demo": 18,
+    "acappella": 6
+  },
+  "artists": [
+    {
+      "artist": "BTS",
+      "country": "KR",
+      "retrieved": 539,
+      "api_recording_count": 539,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 539,
+      "linked_queries": 136
+    },
+    {
+      "artist": "BLACKPINK",
+      "country": "KR",
+      "retrieved": 284,
+      "api_recording_count": 284,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 284,
+      "linked_queries": 198
+    },
+    {
+      "artist": "IU",
+      "country": "KR",
+      "retrieved": 251,
+      "api_recording_count": 251,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 251,
+      "linked_queries": 116
+    },
+    {
+      "artist": "TWICE",
+      "country": "KR",
+      "retrieved": 758,
+      "api_recording_count": 758,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 758,
+      "linked_queries": 352
+    },
+    {
+      "artist": "Red Velvet",
+      "country": "KR",
+      "retrieved": 249,
+      "api_recording_count": 249,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 249,
+      "linked_queries": 82
+    },
+    {
+      "artist": "EXO",
+      "country": "KR",
+      "retrieved": 405,
+      "api_recording_count": 405,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 405,
+      "linked_queries": 217
+    },
+    {
+      "artist": "SEVENTEEN",
+      "country": "KR",
+      "retrieved": 338,
+      "api_recording_count": 338,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 338,
+      "linked_queries": 12
+    },
+    {
+      "artist": "Stray Kids",
+      "country": "KR",
+      "retrieved": 367,
+      "api_recording_count": 367,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 367,
+      "linked_queries": 201
+    },
+    {
+      "artist": "NewJeans",
+      "country": "KR",
+      "retrieved": 113,
+      "api_recording_count": 113,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 113,
+      "linked_queries": 51
+    },
+    {
+      "artist": "aespa",
+      "country": "KR",
+      "retrieved": 242,
+      "api_recording_count": 242,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 242,
+      "linked_queries": 77
+    },
+    {
+      "artist": "SHINee",
+      "country": "KR",
+      "retrieved": 908,
+      "api_recording_count": 908,
+      "cap": 1500,
+      "catalogue_complete": true,
+      "recordings_in_graph": 908,
+      "linked_queries": 751
+    },
+    {
+      "artist": "The Beatles",
+      "country": "GB",
+      "retrieved": 3000,
+      "api_recording_count": 37921,
+      "cap": 3000,
+      "catalogue_complete": false,
+      "recordings_in_graph": 3000,
+      "linked_queries": 1701
+    },
+    {
+      "artist": "Taylor Swift",
+      "country": "US",
+      "retrieved": 2901,
+      "api_recording_count": 2901,
+      "cap": 3000,
+      "catalogue_complete": true,
+      "recordings_in_graph": 2901,
+      "linked_queries": 2322
+    },
+    {
+      "artist": "ABBA",
+      "country": "SE",
+      "retrieved": 1545,
+      "api_recording_count": 1545,
+      "cap": 3000,
+      "catalogue_complete": true,
+      "recordings_in_graph": 1545,
+      "linked_queries": 949
+    },
+    {
+      "artist": "Queen",
+      "country": "GB",
+      "retrieved": 3000,
+      "api_recording_count": 6789,
+      "cap": 3000,
+      "catalogue_complete": false,
+      "recordings_in_graph": 3000,
+      "linked_queries": 2359
+    }
+  ]
+}

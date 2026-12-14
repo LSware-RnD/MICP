@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22ABBA%22+AND+type%3Agroup+AND+country%3ASE&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:33:02.599346+00:00",
+  "http_status": 200,
+  "sha256": "d773e80005378e917ae53dd72bfebb4be1b704009d620de5a56a0711436a1f13",
+  "cache_key": "4b8e295b1450c12e6a8b98ce",
+  "post_body": null
+}

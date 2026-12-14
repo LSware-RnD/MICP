@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/d87e52c5-bb8d-4da8-b941-9f4928627dc8?inc=url-rels&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:33:04.479637+00:00",
+  "http_status": 200,
+  "sha256": "9b0b8d8e7a6965a4de547b5efe3079e7e4d54eae716610678538d8e66ecd9e11",
+  "cache_key": "6b8a4faf448a0df0ceec853d",
+  "post_body": null
+}

@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22TWICE%22+AND+type%3Agroup+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:29:07.272964+00:00",
+  "http_status": 200,
+  "sha256": "fd403da62638e277aa42525ff922f015f2e151c5ee41c6f43f56982976af8177",
+  "cache_key": "9dfe18661a2529540e67833f",
+  "post_body": null
+}

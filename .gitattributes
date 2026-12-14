@@ -1,0 +1,2 @@
+# Keep every file byte-for-byte (checksums in data/ and results/ depend on it).
+* -text

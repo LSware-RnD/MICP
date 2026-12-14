@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22The+Beatles%22+AND+type%3Agroup+AND+country%3AGB&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:30:49.993318+00:00",
+  "http_status": 200,
+  "sha256": "631d35587d19c0612640d6b1cdeed0ae56a903a654be5c6e21003a53d151692b",
+  "cache_key": "d180a3cc5189c94437b56732",
+  "post_body": null
+}

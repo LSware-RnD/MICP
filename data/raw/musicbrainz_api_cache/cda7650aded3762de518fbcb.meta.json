@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22Taylor+Swift%22+AND+type%3Aperson+AND+country%3AUS&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:32:01.819102+00:00",
+  "http_status": 200,
+  "sha256": "585a17a3174b5fb5c0255bf389198fe3e8e6ee599b91c77a106f48b94a0d6178",
+  "cache_key": "cda7650aded3762de518fbcb",
+  "post_body": null
+}

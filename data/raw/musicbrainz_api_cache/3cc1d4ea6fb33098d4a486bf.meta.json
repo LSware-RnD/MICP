@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22Queen%22+AND+type%3Agroup+AND+country%3AGB&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:33:38.830211+00:00",
+  "http_status": 200,
+  "sha256": "ce9ce74075fc72bcb06bffe6df6b5314bd785f82a97434686623d98cbb1ad435",
+  "cache_key": "3cc1d4ea6fb33098d4a486bf",
+  "post_body": null
+}

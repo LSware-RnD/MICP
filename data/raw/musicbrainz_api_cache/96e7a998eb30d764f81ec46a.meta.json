@@ -1,0 +1,6 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22BLACKPINK%22+AND+type%3Agroup+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T04:06:43.187562+00:00",
+  "http_status": 200,
+  "sha256": "bfd34b048ca9b6872a094543769b557760684b28610c88d82f33a8eb858b9961"
+}

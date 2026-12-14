@@ -1,0 +1,379 @@
+{
+  "정상(확인)": {
+    "scenario": "S1",
+    "query": "MICP:WORK:ISRC:R",
+    "lookup_point_replies": {
+      "P1": {
+        "type": "answer",
+        "works": [
+          "W1",
+          "W2"
+        ],
+        "not_works": [],
+        "closed_list": {
+          "complete": true,
+          "scope": {
+            "subject": "R",
+            "predicate": "embodies",
+            "context": {}
+          }
+        }
+      },
+      "P2": {
+        "type": "answer",
+        "works": [
+          "W1",
+          "W2"
+        ],
+        "not_works": [],
+        "closed_list": {
+          "complete": true,
+          "scope": {
+            "subject": "R",
+            "predicate": "embodies",
+            "context": {}
+          }
+        }
+      }
+    },
+    "response": {
+      "S": {
+        "status": "complete",
+        "reasons": [],
+        "F": []
+      },
+      "V": {
+        "W1": "confirmed",
+        "W2": "confirmed"
+      },
+      "A": [],
+      "T": "confirmed",
+      "C": {
+        "positive": {
+          "P1": [
+            "W1",
+            "W2"
+          ],
+          "P2": [
+            "W1",
+            "W2"
+          ]
+        },
+        "negative": {
+          "P1": [],
+          "P2": []
+        },
+        "completeness_declarations": {
+          "P1": {
+            "complete": true,
+            "scope": {
+              "subject": "R",
+              "predicate": "embodies",
+              "context": {}
+            }
+          },
+          "P2": {
+            "complete": true,
+            "scope": {
+              "subject": "R",
+              "predicate": "embodies",
+              "context": {}
+            }
+          }
+        }
+      },
+      "K": []
+    }
+  },
+  "관계 충돌": {
+    "scenario": "S10",
+    "query": "MICP:WORK:ISRC:R",
+    "lookup_point_replies": {
+      "P1": {
+        "type": "answer",
+        "works": [],
+        "not_works": [
+          "W1"
+        ]
+      },
+      "P2": {
+        "type": "answer",
+        "works": [
+          "W1"
+        ],
+        "not_works": []
+      }
+    },
+    "response": {
+      "S": {
+        "status": "complete",
+        "reasons": [],
+        "F": []
+      },
+      "V": {
+        "W1": "relation_conflict"
+      },
+      "A": [],
+      "T": "relation_conflict",
+      "C": {
+        "positive": {
+          "P1": [],
+          "P2": [
+            "W1"
+          ]
+        },
+        "negative": {
+          "P1": [
+            "W1"
+          ],
+          "P2": []
+        }
+      },
+      "K": []
+    }
+  },
+  "조회 미완료": {
+    "scenario": "X12",
+    "query": "MICP:WORK:ISRC:R",
+    "lookup_point_replies": {
+      "P1": {
+        "type": "answer",
+        "works": [
+          "W1"
+        ],
+        "not_works": []
+      },
+      "P2": {
+        "type": "error",
+        "code": "upstream_unavailable"
+      }
+    },
+    "response": {
+      "S": {
+        "status": "partial",
+        "reasons": [
+          "upstream_unavailable"
+        ],
+        "F": [
+          {
+            "provider": "P2",
+            "item": "recording",
+            "code": "upstream_unavailable"
+          },
+          {
+            "provider": "P2",
+            "item": "embodies",
+            "code": "upstream_unavailable"
+          }
+        ]
+      },
+      "V": {
+        "W1": "single_source"
+      },
+      "A": [],
+      "T": "single_source",
+      "C": {
+        "positive": {
+          "P1": [
+            "W1"
+          ]
+        },
+        "negative": {
+          "P1": []
+        }
+      },
+      "K": []
+    }
+  },
+  "판정 대상 식별 불가(유보)": {
+    "scenario": "X1",
+    "query": "MICP:WORK:ISRC:R",
+    "lookup_point_replies": {
+      "P1": {
+        "type": "answer",
+        "works": [],
+        "not_works": [
+          "W1"
+        ]
+      },
+      "P2": {
+        "type": "answer",
+        "works": [
+          "W1"
+        ],
+        "not_works": []
+      }
+    },
+    "response": {
+      "S": {
+        "status": "complete",
+        "reasons": [],
+        "F": []
+      },
+      "V": {},
+      "A": [
+        "deferred"
+      ],
+      "T": "deferred",
+      "C": {
+        "positive": {
+          "P1": [],
+          "P2": [
+            "W1"
+          ]
+        },
+        "negative": {
+          "P1": [
+            "W1"
+          ],
+          "P2": []
+        }
+      },
+      "K": []
+    }
+  },
+  "복합 상태": {
+    "scenario": "X15",
+    "query": "MICP:WORK:ISRC:R",
+    "lookup_point_replies": {
+      "P1": {
+        "type": "answer",
+        "works": [
+          "W1"
+        ],
+        "not_works": []
+      },
+      "P2": {
+        "type": "answer",
+        "works": [
+          "W2"
+        ],
+        "not_works": []
+      },
+      "P3": {
+        "type": "answer",
+        "works": [],
+        "not_works": [
+          "W1"
+        ]
+      },
+      "P4": {
+        "type": "error",
+        "code": "upstream_unavailable"
+      }
+    },
+    "response": {
+      "S": {
+        "status": "partial",
+        "reasons": [
+          "upstream_unavailable"
+        ],
+        "F": [
+          {
+            "provider": "P4",
+            "item": "recording",
+            "code": "upstream_unavailable"
+          },
+          {
+            "provider": "P4",
+            "item": "embodies",
+            "code": "upstream_unavailable"
+          }
+        ]
+      },
+      "V": {
+        "W1": "relation_conflict",
+        "W2": "single_source"
+      },
+      "A": [
+        "divergent"
+      ],
+      "T": "relation_conflict",
+      "C": {
+        "positive": {
+          "P1": [
+            "W1"
+          ],
+          "P2": [
+            "W2"
+          ],
+          "P3": []
+        },
+        "negative": {
+          "P1": [],
+          "P2": [],
+          "P3": [
+            "W1"
+          ]
+        }
+      },
+      "K": []
+    }
+  },
+  "중복 전달": {
+    "scenario": "X9",
+    "query": "MICP:WORK:ISRC:R",
+    "lookup_point_replies": {
+      "P1": {
+        "type": "answer",
+        "works": [
+          "W1"
+        ],
+        "not_works": []
+      },
+      "P2": {
+        "type": "answer",
+        "works": [
+          "W1"
+        ],
+        "not_works": [],
+        "claimants": {
+          "W1": "P1"
+        }
+      },
+      "P3": {
+        "type": "answer",
+        "works": [
+          "W1"
+        ],
+        "not_works": []
+      }
+    },
+    "response": {
+      "S": {
+        "status": "complete",
+        "reasons": [],
+        "F": []
+      },
+      "V": {
+        "W1": "confirmed"
+      },
+      "A": [],
+      "T": "confirmed",
+      "C": {
+        "positive": {
+          "P1": [
+            "W1"
+          ],
+          "P2": [
+            "W1"
+          ],
+          "P3": [
+            "W1"
+          ]
+        },
+        "negative": {
+          "P1": [],
+          "P2": [],
+          "P3": []
+        },
+        "claimants": {
+          "P2": {
+            "W1": "P1"
+          }
+        }
+      },
+      "K": []
+    }
+  }
+}

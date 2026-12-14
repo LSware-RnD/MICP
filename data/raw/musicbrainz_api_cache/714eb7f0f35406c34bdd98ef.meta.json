@@ -1,0 +1,8 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22SEVENTEEN%22+AND+type%3Agroup+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T05:29:52.908996+00:00",
+  "http_status": 200,
+  "sha256": "adcc47059e82e49f1c19e68e6b9b81fbda6875eb118fe73623161d639a2e6fa5",
+  "cache_key": "714eb7f0f35406c34bdd98ef",
+  "post_body": null
+}

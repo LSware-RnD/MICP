@@ -1,0 +1,915 @@
+{
+  "rules_version": "1.0",
+  "cases_including_variants": 38,
+  "passed": 38,
+  "scenarios": [
+    {
+      "id": "S1",
+      "group": "경계",
+      "purpose": "같은 목록을 두 출처가 긍정(완전성 선언 포함)",
+      "input": "P1: +{W1,W2} 선언; P2: +{W1,W2} 선언",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "confirmed"
+        },
+        "A": [],
+        "T": "confirmed"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "confirmed"
+        },
+        "A": [],
+        "T": "confirmed"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(c)",
+      "note": ""
+    },
+    {
+      "id": "S2",
+      "group": "경계",
+      "purpose": "두 출처의 긍정 목록에 공통 관계 없음",
+      "input": "P1: +{W1}; P2: +{W2}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "single_source"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "divergent"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "single_source"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "divergent"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 3",
+      "note": ""
+    },
+    {
+      "id": "S3-a",
+      "group": "경계",
+      "purpose": "한 출처 긍정, 다른 출처 정상 빈 응답",
+      "input": "P1: +{W1}; P2: +{}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "미언급은 부정이 아님, 규칙 2(c)",
+      "note": ""
+    },
+    {
+      "id": "S3-b",
+      "group": "경계",
+      "purpose": "두 출처 모두 정상 빈 응답",
+      "input": "P1: +{}; P2: +{}",
+      "expect": {
+        "S": "complete",
+        "V": {},
+        "A": [],
+        "T": "unmentioned"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {},
+        "A": [],
+        "T": "unmentioned"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 4(V = ∅)",
+      "note": ""
+    },
+    {
+      "id": "S4",
+      "group": "경계",
+      "purpose": "목록이 일부만 겹침",
+      "input": "P1: +{W1,W2}; P2: +{W2,W3}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "confirmed",
+          "W3": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "confirmed",
+          "W3": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(c), 규칙 3 불성립",
+      "note": ""
+    },
+    {
+      "id": "S5",
+      "group": "경계",
+      "purpose": "긍정이 선언 범위가 같은 선언 목록 안",
+      "input": "P1: +{W1,W2} 선언; P2: +{W1}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(b) 불성립",
+      "note": ""
+    },
+    {
+      "id": "S6-a",
+      "group": "경계",
+      "purpose": "선언 목록 밖 긍정(목록 일부 겹침)",
+      "input": "P1: +{W1} 선언; P2: +{W1,W2}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "relation_conflict"
+        },
+        "A": [],
+        "T": "relation_conflict"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "relation_conflict"
+        },
+        "A": [],
+        "T": "relation_conflict"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(b)",
+      "note": ""
+    },
+    {
+      "id": "S6-b",
+      "group": "경계",
+      "purpose": "한쪽 선언, 공통 관계 없음",
+      "input": "P1: +{W1} 선언; P2: +{W2}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "relation_conflict"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "relation_conflict"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "relation_conflict"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "relation_conflict"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(b), 3",
+      "note": ""
+    },
+    {
+      "id": "S6-c",
+      "group": "경계",
+      "purpose": "양쪽 선언, 공통 관계 없음",
+      "input": "P1: +{W1} 선언; P2: +{W2} 선언",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "relation_conflict",
+          "W2": "relation_conflict"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "relation_conflict"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "relation_conflict",
+          "W2": "relation_conflict"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "relation_conflict"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(b), 3",
+      "note": ""
+    },
+    {
+      "id": "S6-d",
+      "group": "경계",
+      "purpose": "빈 목록을 완전하다고 선언",
+      "input": "P1: +{} 선언; P2: +{W1}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "relation_conflict"
+        },
+        "A": [],
+        "T": "relation_conflict"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "relation_conflict"
+        },
+        "A": [],
+        "T": "relation_conflict"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(b)",
+      "note": ""
+    },
+    {
+      "id": "S7",
+      "group": "경계",
+      "purpose": "모두 응답(complete)했지만 선언 없음",
+      "input": "P1: +{W1}; P2: +{W2}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "single_source"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "divergent"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "single_source"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "divergent"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "조회 완료(S)는 완전성 선언이 아님",
+      "note": "complete는 완전성 선언이 아니므로 충돌을 만들지 않는다"
+    },
+    {
+      "id": "S8-a",
+      "group": "경계",
+      "purpose": "선언의 범위가 질의와 다름(5개 변형)",
+      "input": "P1: +{W1} 선언(범위 다름 5종); P2: +{W2}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "single_source"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "divergent"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "single_source"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "divergent"
+      },
+      "S_reasons": [],
+      "variants": 5,
+      "pass_all_variants": true,
+      "basis": "규칙 2(b) 선언 범위 불일치",
+      "note": ""
+    },
+    {
+      "id": "S8-b",
+      "group": "경계",
+      "purpose": "선언의 범위가 질의와 같음",
+      "input": "P1: +{W1} 선언(조건 일치); P2: +{W2}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "relation_conflict"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "relation_conflict"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source",
+          "W2": "relation_conflict"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "relation_conflict"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(b) 선언 범위 일치",
+      "note": ""
+    },
+    {
+      "id": "S9",
+      "group": "경계",
+      "purpose": "판정 대상 식별 불가",
+      "input": "P1: +{W1} 선언; P2: +{W2}; 판정 대상 식별 불가",
+      "expect": {
+        "S": "complete",
+        "V": {},
+        "A": [
+          "deferred"
+        ],
+        "T": "deferred"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {},
+        "A": [
+          "deferred"
+        ],
+        "T": "deferred"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 1",
+      "note": ""
+    },
+    {
+      "id": "S10",
+      "group": "경계",
+      "purpose": "긍정과 명시적 부정",
+      "input": "P1: +{} −{W1}; P2: +{W1}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "relation_conflict"
+        },
+        "A": [],
+        "T": "relation_conflict"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "relation_conflict"
+        },
+        "A": [],
+        "T": "relation_conflict"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(a)",
+      "note": ""
+    },
+    {
+      "id": "X1",
+      "group": "예외: 판정 대상 식별",
+      "purpose": "판정 대상 미식별 상태의 명시적 부정",
+      "input": "P1: +{} −{W1}; P2: +{W1}; 판정 대상 식별 불가",
+      "expect": {
+        "S": "complete",
+        "V": {},
+        "A": [
+          "deferred"
+        ],
+        "T": "deferred"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {},
+        "A": [
+          "deferred"
+        ],
+        "T": "deferred"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 1",
+      "note": "출처 간 판정 없이 부정 주장은 C에 보존"
+    },
+    {
+      "id": "X2",
+      "group": "예외: 유효기간",
+      "purpose": "만료된 완전성 선언",
+      "input": "P1: +{W1} 선언(유효 …~2026-06-30); P2: +{W1,W2}; 질의 시점 2026-12-10",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(b) 만료",
+      "note": ""
+    },
+    {
+      "id": "X3",
+      "group": "예외: 유효기간",
+      "purpose": "유효기간 안의 완전성 선언",
+      "input": "P1: +{W1} 선언(유효 2026-01-01~2027-12-31); P2: +{W1,W2}; 질의 시점 2026-12-10",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "relation_conflict"
+        },
+        "A": [],
+        "T": "relation_conflict"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "relation_conflict"
+        },
+        "A": [],
+        "T": "relation_conflict"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(b) 유효",
+      "note": ""
+    },
+    {
+      "id": "X4",
+      "group": "예외: 유효기간",
+      "purpose": "질의 시점을 알 수 없어 유효성 확인 불가",
+      "input": "P1: +{W1} 선언(유효 …~2027-12-31); P2: +{W1,W2}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(b) 유효성 확인 불가",
+      "note": ""
+    },
+    {
+      "id": "X5",
+      "group": "예외: 3개 이상 출처",
+      "purpose": "세 출처가 같은 관계 긍정",
+      "input": "P1: +{W1}; P2: +{W1}; P3: +{W1}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed"
+        },
+        "A": [],
+        "T": "confirmed"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed"
+        },
+        "A": [],
+        "T": "confirmed"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(c)",
+      "note": ""
+    },
+    {
+      "id": "X6",
+      "group": "예외: 3개 이상 출처",
+      "purpose": "두 출처 일치, 한 출처는 다른 관계만",
+      "input": "P1: +{W1}; P2: +{W1}; P3: +{W2}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "single_source"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "divergent"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed",
+          "W2": "single_source"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "divergent"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(c), 3",
+      "note": ""
+    },
+    {
+      "id": "X7",
+      "group": "예외: 3개 이상 출처",
+      "purpose": "두 출처 긍정, 한 출처 명시적 부정",
+      "input": "P1: +{W1}; P2: +{W1}; P3: +{} −{W1}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "relation_conflict"
+        },
+        "A": [],
+        "T": "relation_conflict"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "relation_conflict"
+        },
+        "A": [],
+        "T": "relation_conflict"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(a)",
+      "note": ""
+    },
+    {
+      "id": "X8",
+      "group": "예외: 중복 전달",
+      "purpose": "같은 원 주장을 다른 조회처가 전달",
+      "input": "P1: +{W1}; P2: +{W1} 전달(원 주장 P1)",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(c) 원 주장 주체 1곳",
+      "note": "조회처 2곳이지만 원 주장 주체는 1곳"
+    },
+    {
+      "id": "X9",
+      "group": "예외: 중복 전달",
+      "purpose": "전달 + 독립 출처",
+      "input": "P1: +{W1}; P2: +{W1} 전달(원 주장 P1); P3: +{W1}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed"
+        },
+        "A": [],
+        "T": "confirmed"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed"
+        },
+        "A": [],
+        "T": "confirmed"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(c) 원 주장 주체 2곳",
+      "note": ""
+    },
+    {
+      "id": "X10",
+      "group": "예외: 공동 오류",
+      "purpose": "두 기관이 같은 잘못된 관계를 독립적으로 긍정",
+      "input": "P1: +{WX}; P2: +{WX}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "WX": "confirmed"
+        },
+        "A": [],
+        "T": "confirmed"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "WX": "confirmed"
+        },
+        "A": [],
+        "T": "confirmed"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(c), 한계",
+      "note": "한계: 확인은 출처 간 일치이며 사실 보장이 아님(탐지 불가)"
+    },
+    {
+      "id": "X11",
+      "group": "예외: 부정만 관측",
+      "purpose": "긍정 없이 부정만 있는 저작물",
+      "input": "P1: +{W1} −{W3}; P2: +{W1}",
+      "expect": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed"
+        },
+        "A": [],
+        "T": "confirmed"
+      },
+      "actual": {
+        "S": "complete",
+        "V": {
+          "W1": "confirmed"
+        },
+        "A": [],
+        "T": "confirmed"
+      },
+      "S_reasons": [],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(부정만 있는 관계는 V에 없음)",
+      "note": "W3은 V에 나오지 않고 C(부정 주장)에만 보존"
+    },
+    {
+      "id": "X12",
+      "group": "예외: 조회 미완료",
+      "purpose": "한 조회처 장애",
+      "input": "P1: +{W1}; P2: +{W1} 장애",
+      "expect": {
+        "S": "partial",
+        "V": {
+          "W1": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "actual": {
+        "S": "partial",
+        "V": {
+          "W1": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "S_reasons": [
+        "upstream_unavailable"
+      ],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "S(장애)",
+      "note": ""
+    },
+    {
+      "id": "X13",
+      "group": "예외: 조회 미완료",
+      "purpose": "한 조회처 접근 제한",
+      "input": "P1: +{W1}; P2: +{W1} 접근 제한",
+      "expect": {
+        "S": "partial",
+        "V": {
+          "W1": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "actual": {
+        "S": "partial",
+        "V": {
+          "W1": "single_source"
+        },
+        "A": [],
+        "T": "single_source"
+      },
+      "S_reasons": [
+        "access_denied"
+      ],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "S(접근 제한)",
+      "note": ""
+    },
+    {
+      "id": "X14",
+      "group": "예외: 조회 미완료",
+      "purpose": "관련 조회처 없음(no_route)",
+      "input": "관련 조회처 없음",
+      "expect": {
+        "S": "partial",
+        "V": {},
+        "A": [],
+        "T": "unmentioned"
+      },
+      "actual": {
+        "S": "partial",
+        "V": {},
+        "A": [],
+        "T": "unmentioned"
+      },
+      "S_reasons": [
+        "no_route"
+      ],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "S(no_route), 규칙 4",
+      "note": "T는 S를 반영하지 않으므로 S와 함께 읽어야 함"
+    },
+    {
+      "id": "X15",
+      "group": "예외: 복합",
+      "purpose": "충돌·불일치·조회 미완료 동시 발생",
+      "input": "P1: +{W1}; P2: +{W2}; P3: +{} −{W1}; P4: +{W1} 장애",
+      "expect": {
+        "S": "partial",
+        "V": {
+          "W1": "relation_conflict",
+          "W2": "single_source"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "relation_conflict"
+      },
+      "actual": {
+        "S": "partial",
+        "V": {
+          "W1": "relation_conflict",
+          "W2": "single_source"
+        },
+        "A": [
+          "divergent"
+        ],
+        "T": "relation_conflict"
+      },
+      "S_reasons": [
+        "upstream_unavailable"
+      ],
+      "variants": 1,
+      "pass_all_variants": true,
+      "basis": "규칙 2(a), 3, 4와 S",
+      "note": ""
+    }
+  ],
+  "referral": [
+    {
+      "id": "R1",
+      "purpose": "Referral을 따라 저작물 상세 조회",
+      "input": "REC-A가 CMO로 Referral",
+      "expect": "참여자 P1 반환, S=complete",
+      "actual": "parties=['P1'], S=complete",
+      "pass": true
+    },
+    {
+      "id": "R2",
+      "purpose": "순환 Referral",
+      "input": "LOOP-A ↔ LOOP-B, 깊이 한도 10",
+      "expect": "방문 기록으로 순환 감지 후 종료",
+      "actual": "code=loop_detected, 호출 2회",
+      "pass": true
+    },
+    {
+      "id": "R3",
+      "purpose": "호출 깊이 한도 도달",
+      "input": "H1→H2→H3→H4 연쇄, 깊이 한도 2",
+      "expect": "limit_reached로 종료(F에 기록)",
+      "actual": "code=limit_reached, 호출 2회",
+      "pass": true
+    },
+    {
+      "id": "R4",
+      "purpose": "상세 조회 단계 접근 제한",
+      "input": "CMO가 T1 상세 거부",
+      "expect": "S=partial, 사유 access_denied",
+      "actual": "S=partial, 사유=['access_denied']",
+      "pass": true
+    }
+  ]
+}

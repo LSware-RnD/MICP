@@ -1,0 +1,4 @@
+# Only needed to redraw results/scale/fig_results.png (experiments/analyze.py).
+# Everything else uses the Python 3.12 standard library.
+matplotlib>=3.8
+numpy>=1.26

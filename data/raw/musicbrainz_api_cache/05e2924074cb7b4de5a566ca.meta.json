@@ -1,0 +1,6 @@
+{
+  "url": "https://musicbrainz.org/ws/2/artist/?query=artist%3A%22BTS%22+AND+type%3Agroup+AND+country%3AKR&limit=10&fmt=json",
+  "retrieved_at_utc": "2026-10-30T04:06:26.521711+00:00",
+  "http_status": 200,
+  "sha256": "75f0dd0e9796e3a83d2fc705d3c29899502c80b9680fc45deb62fc6b1c906368"
+}

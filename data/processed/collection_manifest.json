@@ -1,0 +1,23 @@
+{
+  "updated_at_utc": "2026-12-14T06:03:36.003889+00:00",
+  "measured": {
+    "artists": 15,
+    "unique_recordings": 14898,
+    "unique_linked_recordings": 9523
+  },
+  "chosen": {
+    "artist_selection": "K-pop priority; selected overseas comparators; not probability sampled",
+    "korean_catalogue_cap": 1500,
+    "overseas_catalogue_cap": 3000,
+    "request_spacing_seconds": 1.1,
+    "reserve_rule": "After 14 artists, use listed reserves until >=7500 linked recordings; based on count only",
+    "relation_type": "a3005666-a872-32c3-ad06-98af558e99b0"
+  },
+  "provenance": {
+    "responses_used": 187,
+    "cache_hits_this_run": 187,
+    "retrieval_dates_utc": [
+      "2026-10-30"
+    ]
+  }
+}

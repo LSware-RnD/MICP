@@ -1,0 +1,227 @@
+[
+  {
+    "label": "BTS",
+    "artist_mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+    "api_name": "BTS",
+    "country": "KR",
+    "query": "artist:\"BTS\" AND type:group AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q13580495"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 539,
+    "api_recording_count": 539,
+    "catalogue_complete": true
+  },
+  {
+    "label": "BLACKPINK",
+    "artist_mbid": "48646387-1664-4c9a-9139-9bfd091b823c",
+    "api_name": "BLACKPINK",
+    "country": "KR",
+    "query": "artist:\"BLACKPINK\" AND type:group AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q25056945"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 284,
+    "api_recording_count": 284,
+    "catalogue_complete": true
+  },
+  {
+    "label": "IU",
+    "artist_mbid": "b9545342-1e6d-4dae-84ac-013374ad8d7c",
+    "api_name": "IU",
+    "country": "KR",
+    "query": "artist:\"IU\" AND type:person AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q20145"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 251,
+    "api_recording_count": 251,
+    "catalogue_complete": true
+  },
+  {
+    "label": "TWICE",
+    "artist_mbid": "8da127cc-c432-418f-b356-ef36210d82ac",
+    "api_name": "TWICE",
+    "country": "KR",
+    "query": "artist:\"TWICE\" AND type:group AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q20645861"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 758,
+    "api_recording_count": 758,
+    "catalogue_complete": true
+  },
+  {
+    "label": "Red Velvet",
+    "artist_mbid": "4f0cb3b7-6c06-4317-ae35-ddf3106a17ee",
+    "api_name": "Red Velvet",
+    "country": "KR",
+    "query": "artist:\"Red Velvet\" AND type:group AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q17466114"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 249,
+    "api_recording_count": 249,
+    "catalogue_complete": true
+  },
+  {
+    "label": "EXO",
+    "artist_mbid": "b3785a55-2cf6-497d-b8e3-cfa21a36f997",
+    "api_name": "EXO",
+    "country": "KR",
+    "query": "artist:\"EXO\" AND type:group AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q494717"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 405,
+    "api_recording_count": 405,
+    "catalogue_complete": true
+  },
+  {
+    "label": "SEVENTEEN",
+    "artist_mbid": "e04d239e-9fa8-49b3-b9b7-9e439c3cb1d1",
+    "api_name": "SEVENTEEN",
+    "country": "KR",
+    "query": "artist:\"SEVENTEEN\" AND type:group AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q14524548"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 338,
+    "api_recording_count": 338,
+    "catalogue_complete": true
+  },
+  {
+    "label": "Stray Kids",
+    "artist_mbid": "142b343d-bf5a-428c-a64f-6d1a7566bbe9",
+    "api_name": "Stray Kids",
+    "country": "KR",
+    "query": "artist:\"Stray Kids\" AND type:group AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q46134670"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 367,
+    "api_recording_count": 367,
+    "catalogue_complete": true
+  },
+  {
+    "label": "NewJeans",
+    "artist_mbid": "49204a7a-ed85-407a-828f-6fd46f1d8126",
+    "api_name": "NewJeans",
+    "country": "KR",
+    "query": "artist:\"NewJeans\" AND type:group AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q113189277"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 113,
+    "api_recording_count": 113,
+    "catalogue_complete": true
+  },
+  {
+    "label": "aespa",
+    "artist_mbid": "b51c672b-85e0-48fe-8648-470a2422229f",
+    "api_name": "aespa",
+    "country": "KR",
+    "query": "artist:\"aespa\" AND type:group AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q100877982"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 242,
+    "api_recording_count": 242,
+    "catalogue_complete": true
+  },
+  {
+    "label": "SHINee",
+    "artist_mbid": "70e5098b-c4ae-4cd7-9799-3c1b9b57c753",
+    "api_name": "SHINee",
+    "country": "KR",
+    "query": "artist:\"SHINee\" AND type:group AND country:KR",
+    "cap": 1500,
+    "wikidata_qids_from_artist_url": [
+      "Q269836"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 908,
+    "api_recording_count": 908,
+    "catalogue_complete": true
+  },
+  {
+    "label": "The Beatles",
+    "artist_mbid": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "api_name": "The Beatles",
+    "country": "GB",
+    "query": "artist:\"The Beatles\" AND type:group AND country:GB",
+    "cap": 3000,
+    "wikidata_qids_from_artist_url": [
+      "Q1299"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 3000,
+    "api_recording_count": 37921,
+    "catalogue_complete": false
+  },
+  {
+    "label": "Taylor Swift",
+    "artist_mbid": "20244d07-534f-4eff-b4d4-930878889970",
+    "api_name": "Taylor Swift",
+    "country": "US",
+    "query": "artist:\"Taylor Swift\" AND type:person AND country:US",
+    "cap": 3000,
+    "wikidata_qids_from_artist_url": [
+      "Q26876"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 2901,
+    "api_recording_count": 2901,
+    "catalogue_complete": true
+  },
+  {
+    "label": "ABBA",
+    "artist_mbid": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+    "api_name": "ABBA",
+    "country": "SE",
+    "query": "artist:\"ABBA\" AND type:group AND country:SE",
+    "cap": 3000,
+    "wikidata_qids_from_artist_url": [
+      "Q18233"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 1545,
+    "api_recording_count": 1545,
+    "catalogue_complete": true
+  },
+  {
+    "label": "Queen",
+    "artist_mbid": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+    "api_name": "Queen",
+    "country": "GB",
+    "query": "artist:\"Queen\" AND type:group AND country:GB",
+    "cap": 3000,
+    "wikidata_qids_from_artist_url": [
+      "Q15862"
+    ],
+    "artist_url_mapping_is_not_proof_of_relation_independence": true,
+    "retrieved": 3000,
+    "api_recording_count": 6789,
+    "catalogue_complete": false
+  }
+]
